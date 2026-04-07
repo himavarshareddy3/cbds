@@ -6,10 +6,9 @@ This repository contains a **comprehensive demo video** that showcases the compl
 It provides a clear understanding of the system’s functionality, user interface, and real-time execution flow.
 
 ---
+### ▶️ Watch the Demo  
 
-## ▶️ Watch the Demo
-
-[![Watch the Video](https://img.youtube.com/vi/i8xwTRczFb4/0.jpg)](https://youtu.be/j7sOo6n16Bk?feature=shared)
+[![Watch the Video](https://img.youtube.com/vi/j7sOo6n16Bk/0.jpg)](https://youtu.be/j7sOo6n16Bk)
 
 ---
 
